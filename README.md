@@ -1,186 +1,92 @@
-
-<!-- ================= HEADER ================= -->
+<!-- Header banner -->
+<p align="center">
+  <img src="https://github.com/Asifmahmud436/Asifmahmud436/blob/main/Purple%20Abstract%20Graphic%20Design%20LinkedIn%20Article%20Cover%20Image.png?raw=true" alt="Asif Mahmud, AI and Backend Engineer" width="100%">
+</p>
 
 <h1 align="center">Asif Mahmud</h1>
 
-<h3 align="center">
-  AI & Backend Engineer
-</h3>
-
 <p align="center">
-  Building intelligent systems through backend engineering,
-  real-time speech processing, and distributed AI infrastructure.
+  <strong>AI &amp; Backend Engineer</strong> · Dhaka, Bangladesh<br>
+  <em>Building scalable systems that listen, think, and respond.</em>
 </p>
 
+<!-- Links -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/asif-mahmud-3bb1a627a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:safaandsafa4@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Asifmahmud436">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Asifmahmud436&style=flat-square&color=6366f1&label=PROFILE+VIEWS" />
+  <a href="https://www.linkedin.com/in/asif-mahmud-3bb1a627a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://dominance436.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square" alt="Portfolio"></a>
 </p>
 
 ---
 
-## About Me
+## About
 
-I'm an AI & Backend Engineer focused on building production-grade intelligent applications and scalable backend infrastructure.
-
-My experience includes real-time speech processing, LLM-powered applications, API architecture, and distributed inference systems.
-
-- Building production AI applications with **Python and FastAPI**.
-- Engineering real-time voice pipelines using **WebSockets, STT, LLMs, and TTS**.
-- Designing backend infrastructure for **distributed LLM inference**.
-- Working with PostgreSQL, cloud infrastructure, and production deployments.
-
-Currently based in **Dhaka, Bangladesh**.
-
----
-
-## Engineering Focus
+I build the backend and AI layers of real-time voice and LLM products in Python. My recent work includes a production Arabic speech and LLM platform with live speech-to-text, translation and voice synthesis over WebSockets, and the orchestration layer for a distributed LLM inference network.
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>AI Systems</h3>
-      <ul>
-        <li>LLM Applications & Integration</li>
-        <li>Speech-to-Text & Text-to-Speech</li>
-        <li>Real-time AI Pipelines</li>
-        <li>Context & Streaming Management</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Backend & Infrastructure</h3>
-      <ul>
-        <li>API Architecture</li>
-        <li>Distributed Systems</li>
-        <li>Database Optimization</li>
-        <li>Cloud Deployment & CI/CD</li>
-      </ul>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### Expertise
+
+- **Backend:** FastAPI, Django REST, PostgreSQL, system design
+- **AI/ML:** speech-to-text, LLM integration, RAG architecture, NLP pipelines
+- **Data:** database modeling, performance optimization, observability
+
+</td>
+<td width="50%" valign="top">
+
+### Principles
+
+- Architecture over hacks
+- Observability over blind execution
+- Automation over repetition
+- Ship → Measure → Iterate
+
+</td>
+</tr>
 </table>
 
----
+## Experience
+
+| Role | Company | Period | Focus |
+| --- | --- | --- | --- |
+| AI & Backend Engineer | Shpper (e-Mam), Remote, Dubai | Jan 2026 – Present | Arabic speech and LLM platform: live speech-to-text, translation and voice synthesis over WebSockets |
+| Backend Engineer | WKIT, Dhaka | Aug 2025 – Dec 2025 | REST APIs, schema design and LLM integrations |
+| Backend Lead & CTO | Torbiz, Remote, San Francisco | Aug 2025 – Nov 2025 | Orchestration layer for a distributed LLM inference network |
 
 ## Selected Projects
 
-### e-Mam — AI-powered Islamic Platform
+| Project | Description | Stack | Links |
+| --- | --- | --- | --- |
+| **Bhaingala** | Community-funded web app for tracking and managing local traffic issues | FastAPI, PostgreSQL, Docker, Google Cloud Run | [Live](https://bhaingala.com/) |
+| **Bracademic** | Peer-review platform for rating faculty, with NLP sentiment scoring per instructor | React, Django REST Framework, PostgreSQL, NLP | [Live](https://bracademic.netlify.app/) |
+| **Sruth AI** | Streaming LLaMA chatbot on the Groq API with persistent multi-turn sessions | Django, Groq, SQLite | [Code](https://github.com/Asifmahmud436/Sruth) · [Demo](https://www.facebook.com/share/v/1DwVcZRxrg/) |
 
-`FastAPI` `PostgreSQL` `WebSockets` `Soniox` `ElevenLabs`
+## Tech Stack
 
-Production AI platform with nine modules, including live Arabic transcription, Quran-related features, voice processing, and LLM-powered Islamic assistance.
+| | |
+| --- | --- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Django REST](https://img.shields.io/badge/Django%20REST-ff1709?style=flat-square&logo=django&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
+| **AI & LLM** | ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square) ![Soniox](https://img.shields.io/badge/Soniox-4F46E5?style=flat-square) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) |
+| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Cloud Run](https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white) |
 
-### Torbiz — Distributed AI Inference
+## Current Focus
 
-`Python` `Tauri` `LLM Inference` `GPU Sharing`
+- **Building:** AI-powered monitoring systems and speech processing APIs
+- **Learning:** advanced RAG patterns and distributed systems
 
-Worked on a decentralized AI desktop application that distributes inference tasks across network participants and streams aggregated responses.
-
-### Bhaingala — Community Accountability Platform
-
-`FastAPI` `PostgreSQL` `Docker` `Google Cloud Run`
-
-A community-funded platform for tracking and managing local traffic issues in Bangladesh.
-
-### Bracademic — Faculty Review Platform
-
-`Django REST Framework` `React` `PostgreSQL` `NLP`
-
-A peer-review platform with sentiment analysis for evaluating student feedback and generating instructor-level sentiment scores.
-
----
-
-## Technology Stack
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp" />
-</p>
-
-**Backend & Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,django,postgres,mysql,sqlite" />
-</p>
-
-**AI & Machine Learning**
-
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-LLM-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Whisper-Speech%20Recognition-74AA9C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangChain-LLM%20Framework-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groq-Inference-F55036?style=for-the-badge" />
-</p>
-
-**Infrastructure & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,gcp,linux,git,github,githubactions" />
-</p>
-
----
-
-## Current Interests
-
-```python
-interests = {
-    "ai_infrastructure": [
-        "LLM Inference",
-        "Model Serving",
-        "GPU Computing",
-    ],
-    "systems": [
-        "Distributed Systems",
-        "High-performance Computing",
-        "Backend Architecture",
-    ],
-    "ai": [
-        "Real-time Speech Processing",
-        "LLM Systems",
-        "Inference Optimization",
-    ],
-}
-```
-
----
-
-## GitHub Analytics
+## GitHub Activity
 
 <p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=Asifmahmud436&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asifmahmud436&layout=compact&theme=tokyonight&hide_border=true"
-  />
-</p>
-
-<p align="center">
-  <img
-    width="90%"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Asifmahmud436&theme=tokyonight&hide_border=true"
-  />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Asifmahmud436&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asifmahmud436&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </p>
 
 ---
 
 <p align="center">
-  <i>Building systems that think, communicate, and scale.</i>
-</p>
-
-<p align="center">
-  <sub>Dhaka, Bangladesh 🇧🇩</sub>
+  <em>Open to backend and AI infrastructure roles and collaborations. Let's connect on <a href="https://www.linkedin.com/in/asif-mahmud-3bb1a627a/">LinkedIn</a>.</em>
 </p>
